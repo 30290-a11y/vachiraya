@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ติดต่อ | Portfolio วชิรญาณ์ เลิศศิลป์</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Prompt', 'sans-serif'] },
+          colors: {
+            milk: { 50: '#fff8fb', 100: '#ffeef4', 200: '#ffdbe8', 300: '#ffc2d6', 400: '#ff9ebb', 500: '#f77ba2' },
+            skyfresh: { 50: '#f0f9ff', 100: '#dff2fe', 200: '#b9e6fd', 300: '#8bd5fa', 400: '#5bc0f5', 500: '#2ea8ec', 600: '#1b89c9' }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans bg-milk-50 text-slate-700 antialiased">
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-milk-200">
+    <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+      <a href="index.html" class="font-semibold text-lg text-skyfresh-600">Wachiraya<span class="text-milk-500">.</span>Portfolio</a>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-milk-100" aria-label="เปิดเมนู">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav id="menu" class="hidden md:flex items-center gap-1 text-sm">
+        <a href="index.html" class="px-3 py-2 rounded-full hover:bg-milk-100">หน้าแรก</a>
+        <a href="about.html" class="px-3 py-2 rounded-full hover:bg-milk-100">ประวัติส่วนตัว</a>
+        <a href="projects.html" class="px-3 py-2 rounded-full hover:bg-milk-100">ผลงาน</a>
+        <a href="activities.html" class="px-3 py-2 rounded-full hover:bg-milk-100">กิจกรรมและเกียรติบัตร</a>
+        <a href="contact.html" class="px-3 py-2 rounded-full bg-skyfresh-100 text-skyfresh-600 font-medium">ติดต่อ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-12">
+    <div class="text-center mb-10">
+      <h1 class="text-3xl md:text-4xl font-bold text-slate-800">ติดต่อฉัน</h1>
+      <p class="text-slate-500 mt-2">สนใจพูดคุยหรือสอบถามข้อมูลเพิ่มเติม ติดต่อได้เลยค่ะ</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-8">
+
+      <!-- ===== CONTACT INFO ===== -->
+      <section class="bg-white rounded-3xl p-6 md:p-8 shadow">
+        <h2 class="text-xl font-semibold text-skyfresh-600 mb-5">ช่องทางการติดต่อ</h2>
+        <ul class="space-y-4">
+          <li class="flex items-center gap-4">
+            <span class="w-11 h-11 rounded-full bg-skyfresh-100 flex items-center justify-center text-xl">✉️</span>
+            <div><p class="text-xs text-slate-500">อีเมล</p><a href="mailto:wachiraya.example@email.com" class="hover:text-skyfresh-600">wachiraya.example@email.com</a></div>
+          </li>
+          <li class="flex items-center gap-4">
+            <span class="w-11 h-11 rounded-full bg-milk-200 flex items-center justify-center text-xl">📞</span>
+            <div><p class="text-xs text-slate-500">เบอร์โทรศัพท์</p><a href="tel:0812345678" class="hover:text-skyfresh-600">081-234-5678</a></div>
+          </li>
+          <li class="flex items-center gap-4">
+            <span class="w-11 h-11 rounded-full bg-skyfresh-100 flex items-center justify-center text-xl">💬</span>
+            <div><p class="text-xs text-slate-500">Line ID</p><p>@wachiraya.fahsai</p></div>
+          </li>
+          <li class="flex items-center gap-4">
+            <span class="w-11 h-11 rounded-full bg-milk-200 flex items-center justify-center text-xl">📸</span>
+            <div><p class="text-xs text-slate-500">Instagram</p><p>@fahsai.wachiraya</p></div>
+          </li>
+        </ul>
+
+        <div class="mt-8 text-center">
+          <!-- เปลี่ยนเป็นรูป QR Code Line ของคุณ: images/qr-line.png -->
+          <img src="https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=500&q=80" alt="QR Code ตัวอย่าง" class="w-40 h-40 mx-auto aspect-square object-cover rounded-2xl border-4 border-milk-200 shadow">
+          <p class="text-sm text-slate-500 mt-3">สแกนเพื่อเพิ่มเพื่อนใน Line</p>
+        </div>
+      </section>
+
+      <!-- ===== CONTACT FORM ===== -->
+      <section class="bg-white rounded-3xl p-6 md:p-8 shadow">
+        <h2 class="text-xl font-semibold text-skyfresh-600 mb-5">ส่งข้อความถึงฉัน</h2>
+        <form id="contactForm" class="space-y-4">
+          <div>
+            <label for="name" class="block text-sm mb-1">ชื่อ</label>
+            <input id="name" type="text" required placeholder="ชื่อของคุณ" class="w-full px-4 py-3 rounded-xl border border-milk-200 focus:outline-none focus:ring-2 focus:ring-skyfresh-300">
+          </div>
+          <div>
+            <label for="email" class="block text-sm mb-1">อีเมล</label>
+            <input id="email" type="email" required placeholder="example@email.com" class="w-full px-4 py-3 rounded-xl border border-milk-200 focus:outline-none focus:ring-2 focus:ring-skyfresh-300">
+          </div>
+          <div>
+            <label for="message" class="block text-sm mb-1">ข้อความ</label>
+            <textarea id="message" rows="5" required placeholder="พิมพ์ข้อความที่ต้องการส่ง..." class="w-full px-4 py-3 rounded-xl border border-milk-200 focus:outline-none focus:ring-2 focus:ring-skyfresh-300"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3 rounded-full bg-skyfresh-500 text-white font-medium hover:bg-skyfresh-600 transition">ส่งข้อความ</button>
+          <p id="formMsg" class="hidden text-center text-sm text-skyfresh-600 bg-skyfresh-50 rounded-xl py-3"></p>
+        </form>
+        <p class="text-xs text-slate-400 mt-4">* ฟอร์มนี้เป็นตัวอย่างหน้าจอ ยังไม่ได้ส่งข้อมูลไปที่เซิร์ฟเวอร์ ถ้าต้องการให้ส่งอีเมลจริง สามารถเชื่อมกับบริการเช่น Formspree หรือ EmailJS ได้ภายหลัง</p>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-white border-t border-milk-200 mt-10">
+    <div class="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-slate-500">
+      <p>© 2026 นางสาว วชิรญาณ์ เลิศศิลป์ | โรงเรียนเตรียมอุดมศึกษาพัฒนาการ รัชดา</p>
+      <div class="flex gap-4">
+        <a href="index.html" class="hover:text-skyfresh-600">หน้าแรก</a>
+        <a href="about.html" class="hover:text-skyfresh-600">ประวัติ</a>
+        <a href="projects.html" class="hover:text-skyfresh-600">ผลงาน</a>
+        <a href="activities.html" class="hover:text-skyfresh-600">กิจกรรม</a>
+        <a href="contact.html" class="hover:text-skyfresh-600">ติดต่อ</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', function () {
+      var m = document.getElementById('menu');
+      ['hidden','flex','flex-col','absolute','top-16','right-4','bg-white','p-3','rounded-xl','shadow-lg'].forEach(function (c) { m.classList.toggle(c); });
+    });
+
+    // ฟอร์มติดต่อ (สาธิต)
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var msg = document.getElementById('formMsg');
+      msg.textContent = 'ขอบคุณ ' + document.getElementById('name').value + ' ค่ะ ได้รับข้อความของคุณแล้ว';
+      msg.classList.remove('hidden');
+      this.reset();
+    });
+
+    document.querySelectorAll('img').forEach(function (img) {
+      img.addEventListener('error', function () {
+        this.onerror = null;
+        this.src = 'data:image/svg+xml;utf8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600"><defs><linearGradient id="g"><stop offset="0" stop-color="#ffdbe8"/><stop offset="1" stop-color="#b9e6fd"/></linearGradient></defs><rect width="800" height="600" fill="url(#g)"/></svg>');
+      });
+    });
+  </script>
+</body>
+</html>
